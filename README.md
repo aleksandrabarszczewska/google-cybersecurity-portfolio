@@ -14,7 +14,7 @@ A simulated internal IT audit of a retail organization, reviewing access control
 
 #### [03 — Security Risk Assessment & Network Hardening Recommendations](./03-Security-Risk-Assessment-and-Network-Hardening-Recommendations/)
 
-A security risk assessment and network hardening exercise. The project directory contains the supporting report; its current README appears to duplicate the description of Project 02, so the report itself should be treated as the primary project artifact.
+A security risk assessment focused on network security weaknesses and practical network hardening recommendations. [View project overview](./03-Security-Risk-Assessment-and-Network-Hardening-Recommendations/README.md).
 
 #### [04 — Botium Toys Organizational Risk Assessment](./04-Botium-Toys-Organizational-Risk-Assessment/README.md)
 
@@ -22,7 +22,7 @@ A governance-focused assessment of a fictional retail organization, examining as
 
 #### [11 — Asset Management & Risk Classification](./11-Asset-Management-And-Risk-Classification/)
 
-An exercise focused on identifying and classifying organizational assets to support risk-based protection. The directory includes the supporting PDF; its current README appears to duplicate Project 10, so consult the report for the specific exercise details.
+An asset management and classification exercise focused on identifying organizational assets and supporting risk-based protection. [View project overview](./11-Asset-Management-And-Risk-Classification/README.md).
 
 #### [12 — Cybersecurity Risk Assessment & Risk Register](./12-Cybersecurity-Risk-Assessment-And-Risk-Register/README.md)
 
@@ -38,7 +38,7 @@ A threat assessment based on an unknown USB device discovered at a hospital. Exa
 
 #### [17 — Threat Modeling with the PASTA Framework](./17-Threat-Modeling-With-The-PASTA-Framework/)
 
-A threat-modeling exercise using the PASTA framework. The folder contains the supporting report; its current README appears to duplicate Project 16, so consult the report for the project-specific analysis.
+A structured threat-modeling exercise using the PASTA framework to identify potential threats, attack scenarios, risks, and mitigation measures. [View project overview](./17-Threat-Modeling-With-The-PASTA-Framework/README.md).
 
 ### Security incidents, threat investigation and network analysis
 
@@ -48,7 +48,7 @@ A simulated investigation of a web application compromise involving brute-force 
 
 #### [05 — DNS Service Incident & Network Traffic Analysis](./05-DNS-Service-Incident-And-Network-Traffic-Analysis/)
 
-A DNS service incident and network traffic analysis exercise. The directory contains the supporting report; its current README appears to duplicate Project 04, so consult the report for the specific incident analysis.
+An investigation of a DNS service incident supported by network traffic analysis and documented findings. [View project overview](./05-DNS-Service-Incident-And-Network-Traffic-Analysis/README.md).
 
 #### [06 — Web Server Availability Incident & SYN Flood Analysis](./06-Web-Server-Availability-Incident-And-SYN-Flood-Analysis/README.md)
 
@@ -98,7 +98,7 @@ An investigation of unauthorized payroll changes linked to an inactive contracto
 
 #### [15 — Vulnerability Assessment of Publicly Accessible Database Infrastructure](./15-Vulnerability-Assessment-Of-Publicly-Accessible-Database-Infrastructure/)
 
-A vulnerability assessment exercise focused on publicly accessible database infrastructure. The directory contains the supporting report; its current README appears to duplicate Project 14, so consult the report for the specific findings and recommendations.
+A vulnerability assessment focused on publicly accessible database infrastructure, potential exposure, and remediation recommendations. [View project overview](./15-Vulnerability-Assessment-Of-Publicly-Accessible-Database-Infrastructure/README.md).
 
 #### [23 — Access Control Automation with Python](./23-Access-Control-Automation-With-Python/README.md)
 
