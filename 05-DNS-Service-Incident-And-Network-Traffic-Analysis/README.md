@@ -1,102 +1,31 @@
-# Botium Toys – Organizational Risk Assessment
+# DNS Service Incident & Network Traffic Analysis
 
 ## Overview
 
-This project presents a governance-focused cybersecurity risk assessment conducted for Botium Toys, a fictional retail organization experiencing rapid business growth and expanding e-commerce operations.
+This project documents an investigation of a DNS service incident supported by network traffic analysis. It focuses on examining DNS-related activity, understanding the incident context, and documenting findings relevant to service availability and network security.
 
-The assessment evaluated operational, technical, and compliance-related risks affecting the organization's security posture and aligned findings with the NIST Cybersecurity Framework (CSF).
+## Project focus
 
-## Business Context
+- DNS service incident analysis
+- Network traffic investigation
+- Identification and interpretation of relevant network activity
+- Documentation of findings
+- Security and operational recommendations
 
-Botium Toys operates:
+## Deliverable
 
-- Physical retail locations
-- Warehouse facilities
-- E-commerce platforms
-- Internal IT systems managing customer and payment information
+The original project report is available here:
 
-Rapid growth increased exposure to operational, compliance, and cybersecurity risks requiring formal assessment and mitigation planning.
+[DNS Service Incident and Network Traffic Analysis (PDF)](./DNS-Service-Incident-And-Network-Traffic-Analysis.pdf)
 
-## Assessment Focus Areas
+## Skills demonstrated
 
-The risk assessment focused on:
+- DNS Fundamentals
+- Network Traffic Analysis
+- Incident Investigation
+- Technical Documentation
+- Security Analysis
 
-- Asset Management
-- Data Protection
-- Access Governance
-- Business Continuity
-- Regulatory Compliance
-- Security Governance
+## Portfolio note
 
-## Risks Identified
-
-### Governance Risks
-
-- Lack of formalized security governance processes
-- Incomplete asset classification and ownership
-- Weak access governance practices
-
-### Operational Risks
-
-- Missing disaster recovery planning
-- Inadequate backup procedures
-- Dependence on legacy systems
-
-### Compliance Risks
-
-- Potential GDPR violations
-- PCI DSS compliance gaps
-- Insufficient protection of sensitive customer data
-
-### Security Risks
-
-- Missing intrusion detection capabilities (IDS)
-- Weak password management practices
-- Excessive employee access permissions
-
-## Governance Perspective
-
-The assessment emphasized:
-
-- Risk-based decision making
-- Security governance maturity
-- Regulatory alignment
-- Business continuity planning
-- Organizational accountability
-- Stakeholder-focused remediation strategies
-
-## Framework Alignment
-
-### NIST Cybersecurity Framework (CSF)
-
-The assessment incorporated principles from:
-
-- Identify
-- Protect
-- Detect
-- Respond
-- Recover
-
-### Compliance Considerations
-
-- GDPR
-- PCI DSS
-- Data Protection Best Practices
-
-## Skills Demonstrated
-
-- Organizational Risk Assessment
-- Security Governance
-- Compliance Analysis
-- Asset Management
-- Access Governance
-- Business Continuity Planning
-- NIST CSF
-- GDPR
-- PCI DSS
-- Security Documentation
-- Risk Analysis
-
-## Outcome
-
-This project demonstrates the ability to evaluate organizational cybersecurity risks, identify governance and compliance gaps, assess operational resilience, and develop risk-based recommendations aligned with industry frameworks and business objectives.
+This is an educational project. The PDF report is the primary project artifact; this README provides a concise overview.
